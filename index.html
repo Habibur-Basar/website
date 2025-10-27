@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Habibur Basar | Portfolio</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <link rel="stylesheet" href="styles.css" />
+  <!-- Font Awesome for icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css" />
+  <!-- EmailJS (optional; only needed if you configure it) -->
+  <script src="https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js"></script>
+</head>
+<body>
+  <!-- Top navigation: logo left; merged nav/actions container aligned to right -->
+  <header class="topnav" id="topnav">
+    <div class="logo">Habibur Basar</div>
+
+    <!-- merged container: pushes everything here to the right using margin-left:auto -->
+    <div class="nav-actions">
+      <nav>
+        <ul class="nav-links" id="navLinks">
+          <li><a href="#hero"><i class="fas fa-home"></i> Home</a></li>
+          <li><a href="#about"><i class="fas fa-user"></i> About</a></li>
+          <li><a href="#education"><i class="fas fa-graduation-cap"></i> Education</a></li>
+          <li><a href="#skills"><i class="fas fa-laptop-code"></i> Skills</a></li>
+          <li><a href="#projects"><i class="fas fa-folder"></i> Projects</a></li>
+          <li><a href="#contact"><i class="fas fa-envelope"></i> Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="top-actions">
+        <!-- Resume preview modal trigger -->
+        <button id="resumePreviewBtn" class="resume-btn" title="Preview Resume">
+          <i class="fas fa-file-lines"></i> Resume
+        </button>
+
+        <!-- Dark mode toggle -->
+        <button id="toggle-mode" class="toggle-btn" aria-label="Toggle dark mode" title="Toggle Dark/Light Mode" aria-pressed="false">
+          <i class="fas fa-moon"></i>
+        </button>
+
+        <!-- Mobile hamburger -->
+        <button id="nav-toggle" class="nav-mobile-btn" aria-label="Toggle navigation">
+          <i class="fas fa-bars"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section id="hero" class="section hero-section">
+      <canvas id="heroCanvas" class="hero-canvas" aria-hidden="true"></canvas>
+      <div class="hero-content">
+        <img src="Habibur_Basar.jpg" alt="Habibur Basar" class="hero-img" />
+        <h1 id="typewriter" class="typewriter-heading"></h1>
+        <h2>CSE Student | Web Developer | Competitive Programmer</h2>
+        <div class="hero-cta">
+          <a href="#contact" class="btn ripple">Contact Me</a>
+          <button id="resumePreviewBtnInline" class="btn download-resume ripple">Preview Resume</button>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="section fade-in">
+      <h2 class="section-title">About Me</h2>
+      <p>
+        Hello! I'm a Computer Science Engineering student passionate about web development, algorithms, and problem-solving.
+        Motivated and detail-oriented professional with strong expertise in software development, database management,
+        and problem-solving. Skilled in Java, C++, Oracle, SQL, and Flutter, with experience in building user-friendly
+        applications, managing databases, and delivering high-quality solutions. Known for adaptability, teamwork, and a
+        commitment to meeting deadlines. Passionate about learning new technologies and applying them to real-world
+        challenges to drive efficiency and innovation.
+      </p>
+      <div class="divider" aria-hidden="true"></div>
+    </section>
+
+    <section id="education" class="section fade-in">
+      <h2 class="section-title">Education</h2>
+      <div class="education-list">
+        <div class="education-card slide-in-left">
+          <h3>B.Sc in Computer Science and Engineering</h3>
+          <p><i class="fas fa-university"></i> Mawlana Bhashani Science and Technology University</p>
+          <p>Sontosh, Tangail-1902</p>
+          <p>Year: 2023 - Ongoing</p>
+        </div>
+
+        <div class="education-card slide-in-right">
+          <h3>Higher Secondary Certificate (HSC)</h3>
+          <p><i class="fas fa-school"></i> Armed Police Battalion Public School and College</p>
+          <p>Passing Year: 2020</p>
+          <p>Grade: A+</p>
+        </div>
+
+        <div class="education-card slide-in-right">
+          <h3>Secondary School Certificate (SSC)</h3>
+          <p><i class="fas fa-school"></i> United High School</p>
+          <p>Passing Year: 2018</p>
+          <p>Grade: A+</p>
+        </div>
+
+        <div class="education-card slide-in-right">
+          <h3>Junior School Certificate (JSC)</h3>
+          <p><i class="fas fa-school"></i> United High School</p>
+          <p>Passing Year: 2015</p>
+          <p>Grade: A+</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills" class="section fade-in">
+      <h2 class="section-title">Skills</h2>
+      <div class="skills-list">
+        <div class="skill pulse">Python</div>
+        <div class="skill pulse">Java</div>
+        <div class="skill pulse">C/C++</div>
+        <div class="skill pulse">HTML</div>
+        <div class="skill pulse">CSS</div>
+        <div class="skill pulse">JavaScript</div>
+        <div class="skill pulse">MySQL, MongoDB</div>
+        <div class="skill pulse">Git</div>
+      </div>
+    </section>
+
+    <section id="projects" class="section fade-in">
+      <h2 class="section-title">Projects</h2>
+      <div class="projects-grid">
+        <div class="project-card grow">
+          <img src="project1.jpg" alt="Online Code Editor" />
+          <h3>Online Code Editor</h3>
+          <p>A web-based code editor supporting multiple languages.</p>
+          <a href="#" class="project-link" target="_blank" rel="noopener">View Project</a>
+        </div>
+        <div class="project-card grow">
+          <img src="project2.jpg" alt="Student Management System" />
+          <h3>Student Management System</h3>
+          <p>App to manage student records and grades.</p>
+          <a href="#" class="project-link" target="_blank" rel="noopener">View Project</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section fade-in">
+      <h2 class="section-title">Contact</h2>
+
+      <!-- EmailJS/formspree wiring controlled by script.js -->
+      <form id="contactForm">
+        <input type="text" id="name" name="from_name" placeholder="Name" required />
+        <input type="email" id="email" name="reply_to" placeholder="Email" required />
+        <textarea id="message" name="message" placeholder="Message" required></textarea>
+        <button type="submit" class="btn ripple">Send</button>
+      </form>
+
+      <div id="formMessage" aria-live="polite" class="form-message"></div>
+    </section>
+
+    <footer>
+      <div class="footer-inner">
+        <div class="footer-left">
+          <strong>Habibur Basar</strong> — CSE Student & Web Developer
+        </div>
+        <div class="footer-right">
+          <a href="https://facebook.com/habibur.basar.33" target="_blank" rel="noopener" title="Facebook"><i class="fab fa-facebook"></i></a>
+          <a href="https://github.com/Habibur-Basar" target="_blank" rel="noopener" title="GitHub"><i class="fab fa-github"></i></a>
+          <a href="mailto:hbsiyam.bd@gmail.com" title="Email"><i class="fas fa-envelope"></i></a>
+          <a href="https://www.linkedin.com/in/habibur-basar-siyam-78a40a279/" target="_blank" rel="noopener" title="LinkedIn"><i class="fab fa-linkedin"></i></a>
+        </div>
+      </div>
+      <div class="footer-copy">&copy; 2025 Siyam. All rights reserved.</div>
+    </footer>
+  </main>
+
+  <!-- Resume preview modal -->
+  <div id="resumeModal" class="modal-overlay" aria-hidden="true" role="dialog" aria-modal="true">
+    <div class="modal">
+      <div class="modal-header">
+        <strong>Resume Preview</strong>
+        <button class="modal-close" aria-label="Close preview">✕</button>
+      </div>
+      <div class="modal-body">
+        <iframe id="resumeIframe" src="" title="Resume preview" frameborder="0" style="width:100%;height:72vh;border-radius:8px;"></iframe>
+        <div class="modal-actions" style="margin-top:12px; display:flex; gap:12px; justify-content:flex-end;">
+          <a id="downloadResumeLink" href="Resume_Habibur_Basar.pdf" download class="btn">Download Resume</a>
+          <button class="btn modal-close ripple">Close</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Project preview modal -->
+  <div id="projectModal" class="modal-overlay" aria-hidden="true" role="dialog" aria-modal="true"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
